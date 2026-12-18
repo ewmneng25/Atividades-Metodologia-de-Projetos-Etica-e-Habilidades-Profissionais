@@ -2,6 +2,13 @@
 
 Apresentação interativa em cinco slides, em um único arquivo: `index.html`.
 
+## Links
+
+- [Apresentação do pitch](https://ewmneng25.github.io/Atividades-Metodologia-de-Projetos-Etica-e-Habilidades-Profissionais/)
+- [Plano de Trabalho, seções 1 a 5 (PDF completo, 26 páginas)](https://ewmneng25.github.io/Atividades-Metodologia-de-Projetos-Etica-e-Habilidades-Profissionais/Hornet-Plano-de-Trabalho-Secoes-1-a-5.pdf)
+
+A visualização do GitHub mostra só as primeiras páginas do PDF. Use o link acima para ver todas.
+
 ## Como abrir
 
 1. Baixe o `index.html` (ou o repositório inteiro em **Code > Download ZIP**, na branch `pitch`).

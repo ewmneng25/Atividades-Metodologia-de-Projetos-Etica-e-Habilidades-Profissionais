@@ -17,8 +17,3 @@ A visualização do GitHub mostra só as primeiras páginas do PDF. Use o link a
 | Seta para a direita, Page Down ou espaço | Avança |
 | Seta para a esquerda ou Page Up | Volta |
 | 1 a 5 | Vai direto para o slide |
-
-## Publicar como site (opcional)
-
-Em **Settings > Pages**, escolha **Deploy from a branch**, branch `pitch`, pasta `/ (root)`, e salve.
-O endereço será https://ewmneng25.github.io/Atividades-Metodologia-de-Projetos-Etica-e-Habilidades-Profissionais/

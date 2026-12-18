@@ -22,4 +22,4 @@ Funciona sem internet. Só a fonte Inter vem da rede: sem conexão, o navegador 
 ## Publicar como site (opcional)
 
 Em **Settings > Pages**, escolha **Deploy from a branch**, branch `pitch`, pasta `/ (root)`, e salve.
-O endereço será https://ewmneng25.github.io/Atividade---tica/
+O endereço será https://ewmneng25.github.io/Atividades-Metodologia-de-Projetos-Etica-e-Habilidades-Profissionais/

@@ -44,7 +44,8 @@ nav button[aria-current=true]{background:var(--red);color:#fff;font-weight:600}
 .seta svg{width:30px}
 .seta:hover{background:var(--line)}
 .seta:disabled{opacity:0;pointer-events:none}
-#antes{right:68px}#depois{right:20px}
+.antes{right:68px}.depois{right:20px}
+.antes.esq{right:auto;left:20px}.depois.esq{right:auto;left:68px}
 
 /* 1 */
 #jogo{left:240px;top:218px;width:1120px;height:540px;border-radius:52px;padding:16px 44px;background:#0b0f19;box-shadow:0 30px 60px -20px rgba(15,23,42,.45),inset 0 0 0 2px #2b3445,0 0 calc(var(--calor,0)*110px) calc(var(--calor,0)*22px) rgba(220,38,38,calc(var(--calor,0)*.6))}
@@ -191,8 +192,10 @@ nav button[aria-current=true]{background:var(--red);color:#fff;font-weight:600}
   </div>
   <div id="pedido" class="p"><h2>Nosso pedido</h2><div id="pedidos"></div></div>
 </section>
-<button class="seta" id="antes" aria-label="Voltar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
-<button class="seta" id="depois" aria-label="Avançar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<button class="seta antes esq" aria-label="Voltar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class="seta antes" aria-label="Voltar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class="seta depois esq" aria-label="Avançar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<button class="seta depois" aria-label="Avançar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
 </main>
 
 <script>
@@ -337,8 +340,8 @@ function vai(s, p = 0){
 const avanca = () => passo + 1 < passos[atual] ? vai(atual, passo + 1) : vai(atual + 1);
 const volta = () => passo > 0 ? vai(atual, passo - 1) : atual > 0 && vai(atual - 1, passos[atual - 1] - 1);
 slides.forEach((e, i) => { const b = document.createElement('button'); b.textContent = e.getAttribute('aria-label'); b.onclick = () => vai(i); nav.append(b); });
-function setas(){ $('#antes').disabled = atual === 0 && passo === 0; $('#depois').disabled = atual === slides.length - 1 && passo === passos[atual] - 1; }
-$('#antes').onclick = volta; $('#depois').onclick = avanca;
+function setas(){ $$('.antes').forEach(b => b.disabled = atual === 0 && passo === 0); $$('.depois').forEach(b => b.disabled = atual === slides.length - 1 && passo === passos[atual] - 1); }
+$$('.antes').forEach(b => b.onclick = volta); $$('.depois').forEach(b => b.onclick = avanca);
 palco.addEventListener('click', setas);
 addEventListener('keydown', e => {
   if (e.ctrlKey || e.altKey || e.metaKey) return;

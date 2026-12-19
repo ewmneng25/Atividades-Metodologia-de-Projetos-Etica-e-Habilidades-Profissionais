@@ -11,7 +11,7 @@ A visualização do GitHub mostra só as primeiras páginas do PDF. Use o link a
 
 ## Documentos e evidências por seção
 
-Estes documentos foram a base para os slides do Plano de Trabalho.
+Os documentos das seções 2 e 4 foram a base para os slides do Plano de Trabalho.
 
 ### Seção 2: desafio da equipe e perguntas-guia
 
@@ -21,9 +21,19 @@ Estes documentos foram a base para os slides do Plano de Trabalho.
 
 Folhas preenchidas à mão na Aula 4.
 
-| Matriz RACI da equipe | Acordos de time | Ficha do observador silencioso (Torre de Papel) |
-|---|---|---|
-| ![Foto da matriz RACI preenchida à mão](evidencias/secao-4/matriz-raci.webp) | ![Foto dos acordos de time preenchidos à mão](evidencias/secao-4/acordos-de-time.webp) | ![Foto da ficha do observador silencioso preenchida à mão](evidencias/secao-4/ficha-do-observador.webp) |
+| Matriz RACI da equipe | Acordos de time |
+|---|---|
+| ![Foto da matriz RACI preenchida à mão](evidencias/secao-4/matriz-raci.webp) | ![Foto dos acordos de time preenchidos à mão](evidencias/secao-4/acordos-de-time.webp) |
+
+## Outras atividades da aula
+
+### Aula 4: Torre de Papel
+
+A dinâmica fez parte das atividades da aula, mas não faz parte do Plano de Trabalho.
+
+| Ficha do observador silencioso |
+|---|
+| ![Foto da ficha do observador silencioso preenchida à mão](evidencias/aula-4-torre-de-papel/ficha-do-observador.webp) |
 
 ## Controles
 
